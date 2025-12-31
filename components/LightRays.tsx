@@ -359,7 +359,6 @@ void main() {
             console.warn("Error during WebGL cleanup:", error);
           }
         }
-
         rendererRef.current = null;
         uniformsRef.current = null;
         meshRef.current = null;
